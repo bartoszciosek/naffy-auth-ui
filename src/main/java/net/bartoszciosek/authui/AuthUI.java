@@ -2,7 +2,7 @@ package net.bartoszciosek.authui;
 
 import javax.swing.*;
 
-public class NaffyAuthUI extends JFrame {
+public class AuthUI extends JFrame {
 
     static void main() {
         var panel = new LoginPanel();
