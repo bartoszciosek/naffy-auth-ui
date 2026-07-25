@@ -1,4 +1,4 @@
-package net.bartoszciosek.naffyauthui;
+package net.bartoszciosek.authui;
 
 import javax.swing.*;
 
@@ -7,7 +7,7 @@ public class RegisterPanel extends JFrame {
     private JPanel registerPanel;
 
     public RegisterPanel() {
-        setTitle("Registration");
+        setTitle("Rejestracja");
         setSize(500, 500);
         setContentPane(registerPanel);
     }

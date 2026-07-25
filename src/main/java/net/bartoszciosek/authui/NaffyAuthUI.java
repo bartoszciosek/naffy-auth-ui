@@ -1,4 +1,4 @@
-package net.bartoszciosek.naffyauthui;
+package net.bartoszciosek.authui;
 
 import javax.swing.*;
 

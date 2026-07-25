@@ -1,4 +1,4 @@
-package net.bartoszciosek.naffyauthui;
+package net.bartoszciosek.authui;
 
 import javax.swing.*;
 
@@ -12,7 +12,7 @@ public class LoginPanel extends JFrame {
     private JButton createAccountButton;
 
     public LoginPanel() {
-        setTitle("Login");
+        setTitle("Logowanie");
         setSize(500, 500);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setContentPane(loginPanel);
