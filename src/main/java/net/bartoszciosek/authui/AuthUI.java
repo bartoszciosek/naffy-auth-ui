@@ -1,11 +1,9 @@
 package net.bartoszciosek.authui;
 
-import javax.swing.*;
-
-public class AuthUI extends JFrame {
+public class AuthUI {
 
     static void main() {
-        var panel = new LoginPanel();
-        panel.setVisible(true);
+        new LoginPanel();
+        new RegisterPanel();
     }
 }
